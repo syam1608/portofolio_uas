@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Irham | Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo">IRHAM</div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="skills.html">Skills</a></li>
+    <li><a href="project.html">Project</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="home">
+  <div class="home-text">
+    <h1 class="typing-text"></h1>
+    <p>Mahasiswa Informatika | Web & Network Enthusiast</p>
+  </div>
+
+  <div class="home-img">
+    <img src="./foto/saya.jpeg" alt="profile">
+  </div>
+</section>
+
+<!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 Irham Muhammad Syam</p>
+  </footer>
+
+<script>
+  const text = "Hi, I'm Irham";
+  let index = 0;
+  const speed = 100; // semakin kecil, semakin cepat
+
+  function typeEffect() {
+    if (index < text.length) {
+      document.querySelector(".typing-text").innerHTML += text.charAt(index);
+      index++;
+      setTimeout(typeEffect, speed);
+    }
+  }
+
+  window.onload = typeEffect;
+</script>
+
+</body>
+</html>
